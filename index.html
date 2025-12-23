@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dance Event Website</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Rhythm Fest 2025</h1>
+        <p>Annual College Dance Event</p>
+    </div>
+
+    <div class="section">
+        <h2>About the Event</h2>
+        <p>
+            Rhythm Fest is a college-level dance event where students
+            perform in Solo, Duo, and Group categories.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Dance Categories</h2>
+        <ul>
+            <li>Solo Dance</li>
+            <li>Duo Dance</li>
+            <li>Group Dance</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Register</h2>
+
+        <form onsubmit="register()">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email ID" required>
+
+            <select required>
+                <option value="">Select Category</option>
+                <option>Solo Dance</option>
+                <option>Duo Dance</option>
+                <option>Group Dance</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>©️ 2025 Rhythm Fest | Created by Lavi</p>
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
